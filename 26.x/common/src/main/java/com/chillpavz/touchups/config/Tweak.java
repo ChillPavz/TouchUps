@@ -34,7 +34,6 @@ public enum Tweak {
     DOUBLE_DOORS("double_doors", Category.WORLD),
     HEALING_CAMPFIRE("healing_campfire", Category.WORLD),
     CYCLE_PAINTINGS("cycle_paintings", Category.WORLD),
-    XP_ORB_MERGING("xp_orb_merging", Category.WORLD),
     SILK_TOUCH_BUDDING_AMETHYST("silk_touch_budding_amethyst", Category.SILK_TOUCH),
     SILK_TOUCH_SPAWNER("silk_touch_spawner", Category.SILK_TOUCH),
     SILK_TOUCH_TRIAL_SPAWNER("silk_touch_trial_spawner", Category.SILK_TOUCH),

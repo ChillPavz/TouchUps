@@ -118,8 +118,6 @@
   "touchups.config.healing_campfire.tooltip": "A lit campfire gives Regeneration I to players and passive mobs within 6 blocks. A lit soul campfire gives Fire Resistance instead.",
   "touchups.config.cycle_paintings": "Cycle Paintings",
   "touchups.config.cycle_paintings.tooltip": "Right-click a painting with an empty hand to change it to the next painting of the same size. Sneak to go back.",
-  "touchups.config.xp_orb_merging": "XP Orb Merging",
-  "touchups.config.xp_orb_merging.tooltip": "Experience orbs of any value within 2 blocks of each other glide together and merge when they touch, so fewer orbs are on the ground. The merged orb gives all of its experience at once.",
   "touchups.config.dismount_mobs": "Dismount Mobs",
   "touchups.config.dismount_mobs.tooltip": "Sneak and right-click a boat, minecart or anything else a mob is riding to make the mob get off. Players are never moved.",
   "touchups.config.info_hud_clock": "Clock",

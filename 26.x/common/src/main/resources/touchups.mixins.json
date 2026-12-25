@@ -17,7 +17,6 @@
     "DoorBlockMixin",
     "EnderDragonFightMixin",
     "EnderEyeItemMixin",
-    "ExperienceOrbMixin",
     "FenceGateBlockAccessor",
     "FenceGateBlockMixin",
     "GoatMixin",

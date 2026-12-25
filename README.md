@@ -42,7 +42,6 @@ is off leaves that part of the game as it is in vanilla.
 | Double Doors | Opening a door, trapdoor or fence gate by hand also opens the matching one beside it. Sneak to open one |
 | Healing Campfire | A lit campfire gives Regeneration I to players and passive mobs within 6 blocks; a lit soul campfire gives Fire Resistance |
 | Cycle Paintings | Right-clicking a painting with an empty hand changes it to the next painting of the same size; sneak to go back |
-| XP Orb Merging | Experience orbs of any value within 2 blocks of each other glide together and merge when they touch. The merged orb gives its whole value at once |
 | Silk Touch: Budding Amethyst | Mined with a golden pickaxe with Silk Touch |
 | Silk Touch: Spawner | Mined with a diamond or netherite pickaxe with Silk Touch. It drops empty; a spawn egg sets its mob |
 | Silk Touch: Trial Spawner | Mined with a netherite pickaxe with Silk Touch, keeping its mob, which the item's tooltip names |
