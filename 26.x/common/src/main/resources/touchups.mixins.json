@@ -1,0 +1,55 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.chillpavz.touchups.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "AbstractCowMixin",
+    "AgeableMobMixin",
+    "BlockBehaviourMixin",
+    "BlockItemMixin",
+    "BlockMixin",
+    "BlockStateBaseMixin",
+    "BoneMealItemMixin",
+    "BottleItemMixin",
+    "CampfireBlockEntityAccessor",
+    "CampfireBlockEntityMixin",
+    "DoorBlockMixin",
+    "EnderDragonFightMixin",
+    "EnderEyeItemMixin",
+    "ExperienceOrbMixin",
+    "FenceGateBlockAccessor",
+    "FenceGateBlockMixin",
+    "GoatMixin",
+    "GrindstoneInputSlotMixin",
+    "GrindstoneMenuAccessor",
+    "GrindstoneMenuMixin",
+    "GrindstoneResultSlotMixin",
+    "LivingEntityMixin",
+    "MobMixin",
+    "PaintingInvoker",
+    "PlayerMixin",
+    "RecipeMapMixin",
+    "ServerAdvancementManagerMixin",
+    "ServerPlayerGameModeMixin",
+    "ServerPlayerMixin",
+    "SpawnEggItemMixin",
+    "TrapDoorBlockAccessor",
+    "TrapDoorBlockMixin",
+    "TrialSpawnerMixin",
+    "TrialSpawnerStateDataAccessor"
+  ],
+  "client": [
+    "client.SpellParticleInstantProviderMixin",
+    "client.SpellParticleProviderMixin",
+    "client.SubtitleOverlayMixin",
+    "client.WorldListEntryMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

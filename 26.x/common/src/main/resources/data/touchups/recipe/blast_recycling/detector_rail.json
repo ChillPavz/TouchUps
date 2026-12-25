@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": "minecraft:detector_rail",
+  "result": {
+    "id": "minecraft:iron_ingot",
+    "count": 1
+  }
+}

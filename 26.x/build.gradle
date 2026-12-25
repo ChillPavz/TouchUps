@@ -1,0 +1,32 @@
+plugins {
+    // see https://maven.fabricmc.net/fabric-loom/fabric-loom.gradle.plugin/maven-metadata.xml for new versions
+    id 'net.fabricmc.fabric-loom' version '1.19.7' apply false
+    // see https://projects.neoforged.net/neoforged/moddevgradle for new versions
+    id 'net.neoforged.moddev' version '2.0.147' apply false
+}
+
+// Cloth Config draws the optional settings screen and Mod Menu adds its button on Fabric.
+// Neither is on Maven Central. Both are compile-time only here: the mod runs without them.
+allprojects {
+    repositories {
+        exclusiveContent {
+            forRepository {
+                maven {
+                    name = 'Modrinth'
+                    url = uri('https://api.modrinth.com/maven')
+                }
+            }
+            filter {
+                includeGroup('maven.modrinth')
+            }
+        }
+        maven {
+            name = 'shedaniel'
+            url = uri('https://maven.shedaniel.me/')
+        }
+        maven {
+            name = 'TerraformersMC'
+            url = uri('https://maven.terraformersmc.com/')
+        }
+    }
+}
